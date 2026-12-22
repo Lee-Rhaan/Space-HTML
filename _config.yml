@@ -1,0 +1,5 @@
+# GitHub Pages uses Jekyll. Keep the application source available to Arcadia
+# through the Git submodule, but publish only the legacy landing page here.
+exclude:
+  - index.html
+  - README.md

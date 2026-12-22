@@ -9,7 +9,7 @@
 
 <br>
 
-[![Live Demo](https://img.shields.io/badge/🚀_LAUNCH-SOLAR_DRIFT-2563eb?style=for-the-badge)](https://lee-rhaan.github.io/Space-HTML/)
+[![Live Demo](https://img.shields.io/badge/🚀_LAUNCH-SOLAR_DRIFT-2563eb?style=for-the-badge)](https://arcadia-4o4.pages.dev/)
 ![Version](https://img.shields.io/badge/VERSION-3.2-8b5cf6?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/PLATFORM-WEB_&_MOBILE-059669?style=for-the-badge)
 
@@ -230,7 +230,7 @@ Solar Drift runs directly in modern web browsers.
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
 ![WebGL](https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white)
 ![CesiumJS](https://img.shields.io/badge/CesiumJS-6CADDF?style=for-the-badge)
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=github&logoColor=white)
+![Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-222222?style=for-the-badge&logo=cloudflare&logoColor=white)
 
 </div>
 
@@ -244,7 +244,7 @@ Solar Drift runs directly in modern web browsers.
 | **Three.js** | 3D rendering and celestial environments |
 | **CesiumJS** | Geographic Earth exploration |
 | **WebGL** | GPU-accelerated graphics |
-| **GitHub Pages** | Static website hosting |
+| **Cloudflare Pages** | Arcadia launcher and signed Solar Drift sessions |
 
 ### Architecture
 
@@ -295,9 +295,11 @@ Potential future enhancements include:
 
 ### Option 1 — Launch Online
 
-Visit the live application:
+Open Arcadia and select Solar Drift from the library.
 
-**[🌌 Open Solar Drift](https://lee-rhaan.github.io/Space-HTML/)**
+**[🌌 Open Solar Drift](https://arcadia-4o4.pages.dev/)**
+
+Arcadia uses a reviewed Git submodule revision of this repository. Keep `index.html` as the application source. The GitHub Pages build excludes it via `_config.yml` and publishes `arcadia.html` at the old entry point. Keep Jekyll enabled and exclude future application assets from this legacy build. To restore standalone publishing in an approved rollback, revert the redirect change and check the deployed HTML before switching launcher links.
 
 ### Option 2 — Run Locally
 
@@ -353,7 +355,7 @@ From observing Earth's atmosphere to flying through distant galactic spiral arms
 
 <br>
 
-[![Explore Now](https://img.shields.io/badge/🌍_START_EXPLORING-LAUNCH_SOLAR_DRIFT-2563eb?style=for-the-badge)](https://lee-rhaan.github.io/Space-HTML/)
+[![Explore Now](https://img.shields.io/badge/🌍_START_EXPLORING-LAUNCH_SOLAR_DRIFT-2563eb?style=for-the-badge)](https://arcadia-4o4.pages.dev/)
 
 <br>
 
